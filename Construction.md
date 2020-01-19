@@ -1,5 +1,3 @@
-# Construction
-
 This doc will record what and how the React-IMVC framework finished all works. Wish it will help contributors to comprehend this framework. 
 
 ## Table Of Content
